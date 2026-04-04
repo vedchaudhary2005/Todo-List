@@ -97,7 +97,7 @@ setTodos(newTodos)
           <div className="addTodo my-5 flex flex-col gap-4">
           <h2 className='text-lg font-bold '>Add a Todo</h2>
             <input  onChange={handleChange} value={todo} type="text" className='rounded-md w-full px-5 py-2' />
-            <button onClick={handleAdd} disabled={todo.length<=3} className='bg-blue-500 disabled:bg-blue-400 hover:bg-blue-950 py-1 p-2 text-sm font-bold rounded-md text-white '>Save</button>
+            <button onClick={handleAdd} disabled={todo.length<=1} className='bg-blue-500 disabled:bg-blue-400 hover:bg-blue-950 py-1 p-2 text-sm font-bold rounded-md text-white '>Save</button>
           </div>
           <input className='my-4' onChange={toggleFinsished} type="checkbox" checked={showFinished} /> Show Finished Todos
             <h2 className='text-lg font-bold'>Your Todo</h2>
@@ -111,7 +111,7 @@ setTodos(newTodos)
             <div className={item.isCompleted ? "line-through" : ""}>{item.todo}</div>
             </div>
             <div className="buttons flex h-full">
-              <button onClick={()=>handleEdit(item.id)} className='bg-blue-900 hover:bg-blue-950 py-1 p-2 text-sm font-bold rounded-md text-white m-1'><FaEdit /></button>
+              <button onClick={()=>handleEdit(item.id)} className='bg-blue-900 hover:bg-blue-950  py-1 p-2 text-sm font-bold rounded-md text-white m-1'><FaEdit /></button>
               <button onClick={()=>handleDelete(item.id)} className='bg-blue-900 hover:bg-blue-950 py-1 p-2 text-sm font-bold rounded-md text-white m-1'><MdDeleteSweep /></button>
             </div>
           </div>
